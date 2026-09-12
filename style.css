@@ -1,0 +1,852 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'montserrat',sans-serif;
+}
+:root{
+    --primary-red: #aa281e;
+    --soft-green:#f0f9f4;
+    --white:#ffffff;
+    --text-dark:#333
+
+}
+body{
+    background-image: url(background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    /* background-position: center 50px; */
+    overflow-y: auto;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    box-shadow: 0 2px 5px rgba(150, 150, 150, 0.1);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-img{
+    height: 40px;
+     
+}
+.logo-img:hover{
+      transition: 0.3s ease;
+    transform: scale(1.1);
+}
+.logo-text{
+    font-size: 24px;
+    font-weight: bold;
+    color: #d53434;
+}
+.nav-links{
+    
+    display: flex;
+    list-style: none;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+.nav-links a{
+   
+    text-decoration: none;
+    color: #3c3b3b;
+    padding: 8px 12px;
+
+    border-radius: 5px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+.nav-items{
+   color: #832802;
+   border-radius: 5px;
+   gap: 8px;
+   margin-left: 0;
+   padding: 1px 4px;
+   cursor: pointer; 
+   transition: background-color 0.3s ease; 
+}
+.nav-items a:hover{
+    background-color: #de4040;
+    border-radius: 5px;
+    color: #ffffff !important;
+}
+.nav-btn{
+    color: #c12626 !important;
+    padding: 8px 11px;
+    border: 1.5px solid #f05858;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}.nav-btn a{
+    color: #c12626;
+}
+
+
+.nav-btn:hover{
+    transition: 0.3s ease;
+    transform: scale(1.1);
+}
+
+ .nav-links{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+ }
+ .nav-links .btn{
+    padding: 6px 11px;
+    font-size: 13px;
+ }
+ .nav-btn .btn{
+    padding: 8px 11px;
+      background-color: #c12626,#a00a0a;
+    color: white;
+ }
+
+
+.btn {
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-right: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Create Request Button */
+.request-btn{
+    .request-btn {
+    background: linear-gradient(45deg, #ff4d4d, #b30000) !important;
+    color: white !important;
+    border: none !important;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+    padding: 3px 10px;
+    font-size: 13px;
+}
+.nav-links .request-btn{
+     padding: 3px 10px !important;
+    height: auto !important;
+    line-height: normal !important;
+    
+    background: linear-gradient(45deg, #ff4d4d, #b30000);
+    color: white !important;
+    border: none !important;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    display: inline-block;
+
+}
+
+.request-btn:hover {
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Donor Button */
+.donor-btn {
+    background: linear-gradient(45deg, #28a745, #1e7e34);
+    color: white;
+}
+
+.donor-btn:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 100, 0.6);
+}
+
+
+
+/* hero section*/
+#hero{
+     margin-top: -80px;
+   /* display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 40px 80px; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 58px 8%;
+    min-height: 60vh;
+    gap: 10px;
+}
+#hero .hero-content{ 
+    background-color: rgb(255, 255, 255);
+   padding: 35px;
+   border-radius: 16px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+   max-width: 540px;
+   backdrop-filter: blur(5px);
+  
+}
+#hero .header .main-line{
+    background-color: transparent !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+@keyframes zoomEffect {
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.05);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+/* hero section */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+    min-height: 75vh;
+    gap: 20px;
+}
+
+.hero-content {
+    background-color: transparent; /* വൈറ്റ് ബോക്സ് വരാതിരിക്കാൻ */
+    padding: 10px;
+  
+}
+
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    animation: zoomEffect 5s infinite ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 470px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.header{
+  
+    
+    background: none;
+    background-color: rgb(255, 255, 255);
+    max-width: 300px;
+    min-height: 30px;
+    line-height: 0.9;
+    margin-bottom: 30px;
+    font-family: 'montserrat',sans-serif;
+    display: flex;
+    flex-direction: column;
+    /* font-size: 30px;
+    font-weight: 300; */
+    /* color: #d91919;
+    margin-bottom: 20px; */
+    /* text-transform: uppercase; */
+    /* letter-spacing: -0.5px; */
+    /* letter-spacing: -1.5px;
+    font-family: 'poppins',sans-serif; */
+
+}
+.top-line{
+    font-size: 2.3rem;
+    font-weight: 300;
+    color: #d72020;
+    font-family: 'poppins',sans-serif;
+    margin-bottom: -12px;
+}
+.main-line{
+    font-size: 30px;
+    font-weight: 790;
+    color: #d62a2a;
+    
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+.hero-p{
+     background: none;
+    background-color: rgb(255, 255, 255);
+    max-width: 500px;
+    min-height: 40px;
+    font-size: 9px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+}
+/* buttons style*/
+.hero-btns{
+    display: flex;
+    gap: 20px;
+}
+.btn{
+
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.donate-btn{
+    width: 80pxpx;
+  height: 45px;
+    text-align: center;
+    justify-content: center;
+    /* background-color: #cd0909; */
+    color: white;
+    /* border: 2px solid #db1a1a; */
+    background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+}
+.donate-btn:hover{
+    color: white;
+    /* background-color: #a0250a; */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(223, 56, 56,0.3);
+}
+.find-btn{
+     width: 80pxpx;
+  height: 45px;
+     padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    /* border: 2px solid #db1a1a; */
+    color: #ffffff;
+    /* background-color: #cd0909; */
+    background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+    text-align: center;
+    justify-content: center;
+}
+.find-btn:hover{
+    /* background-color: #880808;
+    color: white; */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(223, 56, 56,0.3);
+}
+#about {
+    
+        /* linear-gradient(rgba(254, 252, 252, 0.9), rgba(245, 243, 243, 0.9)), */
+     
+        background-repeat: no-repeat;
+           background-size: cover;
+    background-position: center;
+    border-radius: 500px;
+ 
+  padding: 80px 10%;
+  /* background: #fff5f5; */
+}
+
+/* TITLE */
+.about-title {
+    width: 400px;
+    border-radius: 10px;
+  text-align: center;
+  font-size: 29px;
+  color: #f7f5f5;
+  margin-bottom: 50px;
+  
+  font-family: 'montserrat',sans-serif;
+  background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+  /* background-color: #ca3018; */
+}
+
+/* 3 BOXES */
+.about-container {
+   color: white;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.about-box {
+  flex: 1;
+  min-width: 250px;
+  max-height: 300px;
+  padding: 25px;
+   color: white;
+   background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+  /* background-color: #ca3018; */
+  border-radius: 10px;
+  border: 1px solid #ca3018;
+  box-shadow: 0 4px 10px rgba(255,0,0,0.1);
+  transition: 0.3s;
+ 
+}
+
+.about-box:hover {
+  transform: translateY(-8px);
+}
+
+.about-box h3 {
+ 
+  color: #fdfbfb;
+  margin-bottom: 10px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  
+}
+
+.about-box p {
+  font-size: 14px;
+  color: #f8f5f5;
+  line-height: 1.6;
+}
+
+
+/* HISTORY SECTION */
+.about-history {
+
+  margin-top: 60px;
+  padding: 30px;
+  /* background: #ca3018; */
+  background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.about-history h3 {
+  color: #f8f4f4;
+  margin-bottom: 15px;
+}
+
+.about-history p {
+  color: white;
+  line-height: 1.7;
+  margin-bottom: 15px;
+
+}
+/* GENERAL SECTION STYLING */
+#features-section {
+    padding: 40px 0;
+}
+
+.section-heading {
+    color: #c12626; /* നിങ്ങളുടെ ഡാർക്ക് റെഡ് കളർ */
+    font-weight: 800;
+    font-size: 2.2rem;
+    position: relative;
+}
+
+.sub-text {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* 1. HOW IT WORKS CARD STYLING */
+.feature-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05); /* സോഫ്റ്റ് പ്രീമിയം ഷാഡോ */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(153, 0, 0, 0.1);
+}
+
+.feature-card .icon-box {
+    width: 50px;
+    height: 50px;
+    color: #d23030; /* നിങ്ങളുടെ ഡാർക്ക് റെഡ് കളർ */
+   
+    background: #d01b27;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0 auto 20px auto;
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* 2. BLOOD STOCK CARD STYLING */
+.stock-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    border-top: 4px solid #ccc; /* ഡിഫോൾട്ട് ബോർഡർ */
+    transition: 0.3s;
+}
+
+
+/* രക്തത്തിന്റെ അളവ് കുറവാണെങ്കിൽ കാണിക്കാൻ (Critical) */
+.stock-card.critical {
+    color: #c12626; /* നിങ്ങളുടെ ഡാർക്ക് റെഡ് കളർ */
+   
+    border-top-color:#cf2a2a;
+  
+}
+.stock-card.critical .stock-status {
+    color: #d93131;
+    font-weight: bold;
+}
+
+/* രക്തം നല്ല രീതിയിൽ ലഭ്യമാണെങ്കിൽ (Available) */
+.stock-card.available {
+    border-top-color: #28a745;
+}
+.stock-card.available .stock-status {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* നോർമൽ സ്റ്റോക്ക് ആണെങ്കിൽ */
+.stock-card.normal {
+    border-top-color: #ffc107;
+}
+.stock-card.normal .stock-status {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.blood-drop, .stock-label-drop {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #d42626;
+    margin-bottom: 10px;
+}
+
+.stock-status {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.stock-count {
+    font-size: 0.95rem;
+    color: #666;
+}
+  /* REVIEW SECTION */
+
+/* .review-section{
+    position: relative;
+    padding: 50px 40px;
+    
+    overflow: hidden;
+} */
+
+/* HEADING */
+/* 
+.review-heading{
+    font-size: 20px;
+    color: #d6212d;
+    margin-bottom: 25px;
+    font-weight: bold;
+} */
+
+/* REVIEW CONTAINER */
+
+
+/* .review-wrapper{
+    
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+} */
+
+/* hide scrollbar */
+
+/* .review-wrapper::-webkit-scrollbar{
+    display: none;
+}
+.review-track{
+    display: flex;
+    gap: 18px;
+    width: max-content;
+animation: infiniteScroll 28s linear infinite;
+
+}
+.review-track:hover{
+    animation-play-state: paused;
+} */
+
+
+/* REVIEW CARD */
+
+/* .review-card{
+    min-width: 240px;
+    max-width: 240px;
+    background: white;
+    border: 2px solid #cb212c;
+    border-radius: 15px;
+    padding: 18px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+} */
+
+/* NAME */
+/* 
+.review-card h4{
+    margin: 0;
+    color: #222;
+    font-size: 16px;
+}
+
+/* SMALL TEXT */
+/* 
+.small-text{
+    color: gray;
+    font-size: 13px;
+    margin-top: 4px;
+} */
+
+/* STARS */
+
+/* .stars{
+    color: gold;
+    font-size: 18px;
+    margin: 12px 0;
+} */
+
+/* REVIEW TITLE */
+
+/* .review-card h3{
+    color: #cd2631;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+REVIEW PARAGRAPH */
+/* 
+.review-card p{
+    color: #444;
+    line-height: 1.6;
+    font-size: 14px;
+}  */
+
+/* SCROLL BUTTONS */
+
+.scroll-btn {
+ display: none;
+}
+
+/* BUTTON HOVER */
+
+.scroll-btn:hover{
+    background: #c01927;
+}
+
+/* LEFT BUTTON */
+
+.left-btn{
+    left: 5px;
+}
+
+/* RIGHT BUTTON */
+
+.right-btn{
+    right: 5px;
+}
+
+/* CONTACT BOX */
+.contact-box{
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: 60px auto;
+}
+
+/* TITLE */
+.form-title{
+    color: #d53232;
+    font-weight: bold;
+}
+
+/* INPUT FOCUS */
+.form-control:focus{
+    border-color:#de1b1b;
+    box-shadow:0 0 5px rgba(204,0,0,0.3);
+}
+/* Floating Emergency Button Design */
+.emergency-float-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #c70f0f;
+    color: #ffffff;
+    padding: 14px 24px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    z-index: 9999; /* എപ്പോഴും വെബ്‌സൈറ്റിന് മുകളിൽ കാണാൻ */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s ease-in-out;
+    animation: pulseBlink 1.6s infinite;
+}
+
+.emergency-float-btn:hover {
+    transform: scale(1.05);
+    background-color: #bd2130;
+}
+/* Mobile Responsive Adjustments (സ്ക്രീൻ സൈസ് 576px-ൽ താഴെ വരുമ്പോൾ) */
+@media (max-width: 576px) {
+    .emergency-float-btn {
+        bottom: 15px;         /* ഫോണിൽ താഴെ നിന്നുള്ള ദൂരം കുറയ്ക്കുന്നു */
+        right: 15px;          /* ഫോണിൽ വലത് വശത്ത് നിന്നുള്ള ദൂരം കുറയ്ക്കുന്നു */
+        padding: 8px 14px;    /* ഫോണിൽ ബട്ടണിന്റെ വലുപ്പം കുറയ്ക്കുന്നു */
+        font-size: 12px;      /* ഫോണിൽ അക്ഷരങ്ങളുടെ സൈസ് ചെറുതാക്കുന്നു */
+        border-radius: 30px;
+    }
+}/* Mobile Responsive Adjustments (സ്ക്രീൻ സൈസ് 576px-ൽ താഴെ വരുമ്പോൾ) */
+
+
+/* Blinking / Pulsing Animation */
+@keyframes pulseBlink {
+    0% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(220, 53, 69, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+    }
+}
+
+/* BUTTON */
+.btn-custom{
+    background: linear-gradient(to right, #ff4d4d, #cc0000);
+    border: none;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.blood-footer{
+ 
+    background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
+    color: white;
+    font-size: 13px;
+}
+
+.blood-footer a{
+    color: white;
+    text-decoration: none;
+    
+}
+
+.blood-footer a:hover{
+    text-decoration: underline;
+}
+
+
+
+@keyframes infiniteScroll {
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-50%);
+    }
+
+}
+/* INFINITE AUTO SCROLL REVIEW SECTION WITH RED ACCENT */
+.review-scroll-wrapper {
+    overflow: hidden !important;
+    position: relative !important;
+    width: 100% !important;
+    padding: 20px 0 !important;
+}
+
+.review-track {
+    display: flex !important;
+    gap: 20px !important;
+    width: max-content !important;
+    animation: infiniteScroll 25s linear infinite !important;
+}
+
+/* Mouse ഹോവർ ചെയ്യുമ്പോൾ സ്ക്രോളിംഗ് പോസ് ആകും */
+.review-scroll-wrapper:hover .review-track {
+    animation-play-state: paused !important;
+}
+
+/* Red Highlighted Review Card */
+.review-card {
+    background: #ffffff !important;
+    border: 1.5px solid #ffccd0 !important;
+    border-top: 4px solid #dc3545 !important; /* Red Top Border */
+    border-radius: 14px !important;
+    padding: 22px !important;
+    width: 310px !important;
+    flex-shrink: 0 !important;
+    text-align: left !important;
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.08) !important;
+    transition: transform 0.3s ease !important;
+}
+
+.review-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 8px 20px rgba(220, 53, 69, 0.18) !important;
+}
+
+.review-card .stars {
+    color: #ffc107 !important; /* Golden Stars */
+    font-size: 16px !important;
+}
+
+/* Loop Animation */
+@keyframes infiniteScroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-330px * 6)); /* 6 കാർഡുകൾ മാറുമ്പോൾ തുടർച്ചയായി ലൂപ്പ് ചെയ്യും */
+    }
+}
+
+/* Responsive for Mobile */
+@media (max-width: 576px) {
+    .review-card {
+        width: 270px !important;
+        padding: 18px !important;
+    }
+    @keyframes infiniteScroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(calc(-290px * 6)); }
+    }
+}
