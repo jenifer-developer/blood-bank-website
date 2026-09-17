@@ -30,8 +30,8 @@
                         <li class="nav-item nav-items"><a class="nav-link" href="#hero">Home</a></li>
                         <li class="nav-item nav-items"><a class="nav-link" href="#about">About us</a></li>
                         <li class="nav-item nav-items"><a class="nav-link" href="#contact-section">Contact</a></li>
-                        <li class="nav-item nav-btn"><a class="nav-link" href="login-b.html">Login</a></li>
-                        <li class="nav-item nav-btn"><a class="nav-link" href="sign-b.html">Sign Up</a></li>
+                        <li class="nav-item nav-btn"><a class="nav-link" href="login-b.php">Login</a></li>
+                        <li class="nav-item nav-btn"><a class="nav-link" href="sign-b.php">Sign Up</a></li>
                         <li class="nav-item nav-btn">
                             <a href="request.html" class="Request-btn nav-link">Create Request</a>
                         </li>
@@ -58,8 +58,8 @@
                                 a click away. Whether it is an emergency surgery, ongoing medical treatment, or an unexpected crisis.
                             </p>
                             <div class="hero-btns">
-                                <a href="donate.html" class="btn donate-btn">Donate</a>
-                                <a href="bfind.html" class="find-btn">Find Donor</a>
+                                <a href="donate.php" class="btn donate-btn">Donate</a>
+                                <a href="bfind.php" class="find-btn">Find Donor</a>
                             </div>
                         </div>
                     </div>

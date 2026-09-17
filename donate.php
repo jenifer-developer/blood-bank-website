@@ -1,3 +1,32 @@
+<?php
+session_start();
+include 'db.php';
+
+if (isset($_POST['submit_donation'])) {
+    $donation_type    = $_POST['donation_type'];
+    $full_name        = $_POST['full_name'];
+    $age              = $_POST['age'];
+    $gender           = $_POST['gender'];
+    $phone            = $_POST['phone'];
+    $email            = $_POST['email'];
+    $blood_group      = $_POST['blood_group'];
+    $last_donation    = !empty($_POST['last_donation']) ? $_POST['last_donation'] : NULL;
+    $first_time_donor = $_POST['first_time_donor'];
+    $appointment_date = !empty($_POST['appointment_date']) ? $_POST['appointment_date'] : NULL;
+    $appointment_time = !empty($_POST['appointment_time'])? $_POST['appointment_date'] : NULL;
+
+    $sql = "INSERT INTO donors (donation_type, full_name, age, gender, phone, email, blood_group, last_donation, first_time_donor, appointment_date, appointment_time) 
+            VALUES ('$donation_type', '$full_name', '$age', '$gender', '$phone', '$email', '$blood_group', '$last_donation', '$first_time_donor', '$appointment_date', '$appointment_time')";
+
+    if (mysqli_query($conn, $sql)) {
+        header("location: bfind.php?status=success");
+        exit();
+
+}else{
+    echo "error: " . mysqli_error($conn);
+}}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,11 +128,11 @@
                 <h3 class="mb-3">Appointment</h3>
                 <div class="col-md-6 mb-3">
                     <label class="form-label text-muted small mb-1">Preferred Date</label>
-                    <input type="date" name="appointment_date" class="form-control" required>
+                    <input type="date" name="appointment_date" class="form-control" >
                 </div>
                 <div class="col-md-6 mb-3">
                     <label class="form-label text-muted small mb-1">Preferred Time</label>
-                    <input type="time" name="appointment_time" class="form-control" required>
+                    <input type="time" name="appointment_time" class="form-control" >
                 </div>
 
                 <!-- Health Check -->

@@ -1,3 +1,19 @@
+<?php
+session_start();
+include 'db.php';
+
+// ഡാറ്റാബേസിൽ നിന്ന് എല്ലാ ഡോണർമാരുടെയും വിവരങ്ങൾ എടുക്കുന്നു
+$sql = "SELECT full_name as name, blood_group as blood, city, 'Center' as area, 'Kerala' as state, 'Available' as status, phone FROM donors";
+$result = mysqli_query($conn, $sql);
+
+$dbDonors = [];
+if ($result && mysqli_num_rows($result) > 0) {
+    while ($row = mysqli_fetch_assoc($result)) {
+        $dbDonors[] = $row;
+    }
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -145,6 +161,8 @@ const dummyDonors = [
     { name: "Suresh Kumar", blood: "AB+", city: "Trivandrum", area: "Kazhakkoottam", state: "Kerala", status: "Busy", phone: "9876543213" },
     { name: "Deepak V", blood: "O-", city: "Kochi", area: "Vytilla", state: "Kerala", status: "Available", phone: "9876543214" }
 ];
+const dbDonors = <?php echo json_encode($dbDonors); ?>;
+const allDonors = [...dummyDonors, ...dbDonors];
 
 function searchDonors(event) {
     event.preventDefault(); // പേജ് റീലോഡ് തടയുന്നു
@@ -159,7 +177,7 @@ function searchDonors(event) {
     resultsContainer.innerHTML = ""; // പഴയ റിസൾട്ട് ക്ലിയർ ചെയ്യുന്നു
 
     // സെർച്ച് ഫിൽട്ടറിംഗ്
-    const filtered = dummyDonors.filter(donor => {
+    const filtered = allDonors.filter(donor => {
         const matchBlood = !selectedBlood || donor.blood.toLowerCase() === selectedBlood;
         const matchCity = !enteredCity || donor.city.toLowerCase().includes(enteredCity);
         const matchArea = !enteredArea || donor.area.toLowerCase().includes(enteredArea);

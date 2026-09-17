@@ -1,3 +1,46 @@
+<?php
+
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
+include 'db.php';
+
+if (isset($_POST['signup_btn'])){
+    $name = $_POST['full_name'];
+    $blood_group = $_POST['blood_group'];
+    $phone = $_POST['phone'];
+    $city = $_POST['city'];
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+
+    $check_query = "SELECT * FROM users WHERE email='$email' OR phone='$phone'";
+    $check_result = mysqli_query($conn, $check_query);
+
+    if (mysqli_num_rows($check_result) > 0) {
+        echo "<script>
+               alert('email or phone number already exists!');
+                 window.history.back();
+                 </script>";
+
+    }else {
+        $sql = "INSERT INTO users (name, blood_group, phone, city, email, password)
+          VALUES ('$name', '$blood_group', '$phone', '$city', '$email', '$password')";
+
+               if (mysqli_query($conn, $sql)) {
+                header("Location: login-b.php?success=1");
+                exit();
+               }
+
+          else {
+            echo "Error: " . mysqli_error($conn);
+          }
+}}
+
+?>
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +60,7 @@
             <p class="subtittle text-center">Enter your details to create an account</p><br>
 
             <!-- Form configured for PHP processing -->
-            <form action="signup.php" method="POST">
+            <form action="sign-b.php" method="POST">
                 
                 <div class="input-box mb-3">
                     <label class="form-label">Full Name</label>
