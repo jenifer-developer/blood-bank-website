@@ -11,10 +11,7 @@ body{
       padding: 0;
       width: 100%;
       height: 100vh;
-      /* background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%); */
-     /* background-color: #ca3018; */
      
-
      
       background-size: 400% 400%;
       animation: gradient 15s ease infinite;
@@ -32,13 +29,7 @@ body{
         background-position: 0% 50%;
     }
 }
-/* body::after{
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background-color: #e88383;
-    /* opacity: 0.03;   VERY LOW */
+
 
    body::after {
     content: "";
@@ -71,7 +62,7 @@ body{
     background: white;
     border-radius: 16px;
     overflow: hidden;
-    /* box-shadow: 0 8px 20px rgba(0,0,0,0.15); */
+  
      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
 }
 h2{
@@ -191,18 +182,3 @@ input:focus{
 .signup-links a:hover{
     text-decoration: underline;
 }
-/* .forgot-link{
-    text-align: right;
-   font-size: 12px;
-    margin-bottom: 5px;
-    
-}
-.forgot-link a{
-    text-decoration: none;
-    color: rgb(144, 144, 249);
-     font-size: 12px;
-}
-.signup-links{
-    font-size: 13px;
-
-} */

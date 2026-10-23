@@ -49,8 +49,10 @@ if (isset($_POST['signup_btn'])){
     <title>Sign Up - Blood Bank</title>
 
     <!-- Bootstrap CSS -->
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Custom CSS (Untouched) -->
+     
     <link rel="stylesheet" href="sign-b.css">
 </head>
 <body>

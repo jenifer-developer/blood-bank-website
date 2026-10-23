@@ -1,3 +1,34 @@
+<?php
+// ഡാറ്റാബേസ് കണക്ഷൻ
+$conn = new mysqli("localhost", "root", "", "blood_bank");
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// ഫൂട്ടറിലെ ഫോം സബ്മിറ്റ് ആയാൽ മാത്രം പ്രവർത്തിക്കാൻ
+if (isset($_POST['submit_contact'])) {
+    $full_name = $_POST['full_name'];
+    $email     = $_POST['email'];
+    $phone     = $_POST['phone'];
+    $city      = $_POST['city'];
+    $message   = isset($_POST['message']) ? $_POST['message'] : '';
+
+    $sql = "INSERT INTO contact_messages (full_name, email, phone, city, message) 
+            VALUES ('$full_name', '$email', '$phone', '$city', '$message')";
+
+    if ($conn->query($sql) === TRUE) {
+        echo "<script>
+                alert('Your Message has been sent successfully!');
+                window.location.href = 'index.php';
+              </script>";
+        exit();
+    } else {
+        echo "<script>alert('Error: " . $conn->error . "');</script>";
+    }
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,7 +64,7 @@
                         <li class="nav-item nav-btn"><a class="nav-link" href="login-b.php">Login</a></li>
                         <li class="nav-item nav-btn"><a class="nav-link" href="sign-b.php">Sign Up</a></li>
                         <li class="nav-item nav-btn">
-                            <a href="request.html" class="Request-btn nav-link">Create Request</a>
+                            <a href="request.php" class="Request-btn nav-link">Create Request</a>
                         </li>
                     </ul>
                 </div>
@@ -351,7 +382,7 @@
                 <div class="contact-box">
                     <h3 class="text-center form-title mb-4">Contact Us</h3>
 
-                    <form action="contact.php" method="POST">
+                    <form action="index.php" method="POST">
                         <div class="row">
                             <div class="col-md-6 mb-3">
                                 <input type="text" name="full_name" class="form-control" placeholder="Full Name" required>
@@ -394,8 +425,8 @@
                     <div class="col-md-4 mb-3">
                         <h5>Quick Links</h5>
                         <p><a href="#hero">Home</a></p>
-                        <p><a href="donate.html">Donate</a></p>
-                        <p><a href="request.html">Request</a></p>
+                        <p><a href="donate.php">Donate</a></p>
+                        <p><a href="request.php">Request</a></p>
                     </div>
 
                     <div class="col-md-4 mb-3">
@@ -410,9 +441,9 @@
         </footer>
     </main>
     <!-- Floating Emergency Button (JavaScript Navigation) -->
-<div class="emergency-float-btn" id="emergencyFloatingBtn">
-    <span class="pulse-icon">🚨</span> Emergency Need?
-</div>
+<a href="view_request.php"  class="emergency-float-btn" text-decoration-none id="emergencyFloatingBtn">
+    <span class="pulse-icon">🚨</span> Emergency Need
+</a>
 
 <!-- JavaScript File Reference -->
 <script src="script.js"></script>

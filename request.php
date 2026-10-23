@@ -1,3 +1,38 @@
+<?php
+session_start();
+include 'db.php';
+
+if (isset($_POST['submit_request'])) {
+    $patient_name = $_POST['patient_name'];
+    $age  = $_POST['age'];
+    $gender = $_POST['gender'];
+    $phone = $_POST['phone'];
+    $alt_phone = $_POST['alt_phone'];
+    $blood_group = $_POST['blood_group'];
+    $units = $_POST['units'];
+    $urgency = $_POST['urgency'];
+    $hospital_name = $_POST['hospital_name'];
+    $city = $_POST['city'];
+    $address = $_POST['address'];
+    $reason = $_POST['reason'];
+    $required_data= $_POST['required_data'];
+
+    $sql = "INSERT INTO blood_requests (patient_name,age,gender, phone,
+     alt_phone, blood_group, units, urgency ,hospital_name, city, address, reason, required_data)
+     VALUES ('$patient_name', '$age', '$gender', '$phone', '$alt_phone', '$blood_group',
+      '$units', '$urgency', '$hospital_name', '$city', '$address', '$reason', '$required_data')";
+
+      if (mysqli_query($conn, $sql)){
+        echo "<script>alert('blood request submitted successfully!'); window.location.href='index.php';</script>";
+      }else {
+        echo "error: " . mysqli_error($conn);
+      }
+}
+
+
+?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +44,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="request.css">
+    <link rel="stylesheet" href="request.css?v=1">
 </head>
 
 <body>
@@ -92,7 +127,7 @@
                 <div class="col-md-6">
                     <input type="text" name="city" class="form-control" placeholder="City / District" required>
                 </div>
-            </div><textarea name="address" class="form-control mb-3" rows="3" placeholder="Full Address" required></textarea>
+            <textarea name="address" class="form-control mb-3" rows="3" placeholder="Full Address" required></textarea>
 
             <!-- ADDITIONAL INFO -->
             <div class="section-title">Additional Info</div>

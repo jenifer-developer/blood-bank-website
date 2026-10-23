@@ -6,19 +6,19 @@ if (isset($_POST['login_btn'])) {
     $email = $_POST['email'];
     $password = $_POST['password'];
 
-    // ഇമെയിൽ പരിശോധിക്കുന്നു 🔍
+    // checking email🔍
     $sql = "SELECT * FROM users WHERE email='$email'";
     $result = mysqli_query($conn, $sql);
 
     if (mysqli_num_rows($result) > 0) {
         $user = mysqli_fetch_assoc($result);
         
-        // പാസ്‌വേഡ് ശരിയാണോ എന്ന് പരിശോധിക്കുന്നു 🔑
+        // checking password 🔑
         if ($password == $user['password']) {
             $_SESSION['user_id'] = $user['id'];
             $_SESSION['user_name'] = $user['name'];
             
-            // വിജയകരമായി ലോഗിൻ ചെയ്താൽ index.php പേജിലേക്ക് പോകും 🚀
+            // it will go index.php after login succssess 🚀
             header("Location: index.php");
             exit();
         } else {
@@ -105,10 +105,7 @@ if (isset($_POST['login_btn'])) {
             </div>
 
             <div class="right-side col-md-6 d-none d-md-block">
-                <!-- <div class="Welcome-text">
-                    <h1>Hey!</h1>
-                    <p>Welcome Back</p>
-                </div> -->
+               
             </div>
 
         </div>

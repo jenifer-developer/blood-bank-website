@@ -141,7 +141,7 @@ if ($result && mysqli_num_rows($result) > 0) {
 <!-- RESULT SECTION -->
 <section class="result text-center py-5">
     <div class="container">
-        <!-- റിസൾട്ട് വരാനുള്ള തത്സമയ ഭാഗം -->
+       
         <div id="donor-results" class="row g-4 justify-content-center">
             <h4 class="text-muted">Please select search criteria to find donors</h4>
         </div>
@@ -153,7 +153,7 @@ if ($result && mysqli_num_rows($result) > 0) {
 
 <!-- JAVASCRIPT LOGIC FOR DYNAMIC SEARCH -->
 <script>
-// സാമ്പിൾ ഡോണർ ഡാറ്റാബേസ് (ഇന്റർവ്യൂ പ്രസന്റേഷന് കാണിക്കാൻ)
+// sample donors
 const dummyDonors = [
     { name: "Rahul Sharma", blood: "A+", city: "Kochi", area: "Aluva", state: "Kerala", status: "Available", phone: "9876543210" },
     { name: "Anjali Nair", blood: "O+", city: "Kochi", area: "Edappally", state: "Kerala", status: "Available", phone: "9876543211" },
@@ -165,7 +165,7 @@ const dbDonors = <?php echo json_encode($dbDonors); ?>;
 const allDonors = [...dummyDonors, ...dbDonors];
 
 function searchDonors(event) {
-    event.preventDefault(); // പേജ് റീലോഡ് തടയുന്നു
+    event.preventDefault(); // reloard the page
 
     const selectedBlood = document.getElementById('blood_group').value.toLowerCase();
     const enteredCity = document.getElementById('city').value.toLowerCase().trim();
@@ -174,9 +174,9 @@ function searchDonors(event) {
     const selectedStatus = document.getElementById('availability').value.toLowerCase();
 
     const resultsContainer = document.getElementById('donor-results');
-    resultsContainer.innerHTML = ""; // പഴയ റിസൾട്ട് ക്ലിയർ ചെയ്യുന്നു
+    resultsContainer.innerHTML = ""; 
 
-    // സെർച്ച് ഫിൽട്ടറിംഗ്
+    // search filtering
     const filtered = allDonors.filter(donor => {
         const matchBlood = !selectedBlood || donor.blood.toLowerCase() === selectedBlood;
         const matchCity = !enteredCity || donor.city.toLowerCase().includes(enteredCity);
@@ -187,7 +187,7 @@ function searchDonors(event) {
         return matchBlood && matchCity && matchArea && matchState && matchStatus;
     });
 
-    // റിസൾട്ട് കാർഡുകളായി സ്ക്രീനിൽ കാണിക്കുന്നു
+    // showing as a result cards
     if (filtered.length > 0) {
         filtered.forEach(donor => {
             const badgeClass = donor.status === 'Available' ? 'bg-success' : 'bg-secondary';

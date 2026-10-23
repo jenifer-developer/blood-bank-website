@@ -149,13 +149,13 @@ body {
     padding: 15px;
 }/* --- DONOR RESULT CARDS (പുതായി ചേർത്തത്) --- */
 
-/* താഴെ വരുന്ന ഓരോ ഡോണർ കാർഡിന്റെയും സ്റ്റൈൽ */
+
 .donor-card {
     background: white;
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    border-left: 5px solid #a00a0a; /* നിങ്ങളുടെ ചുവപ്പ് കളർ */
+    border-left: 5px solid #a00a0a; 
     transition: 0.3s;
 }
 
@@ -164,7 +164,7 @@ body {
     box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-/* ബ്ലഡ് ഗ്രൂപ്പ് ബാഡ്ജ് */
+
 .blood-badge {
     background: #a00a0a;
     color: white;
@@ -173,7 +173,7 @@ body {
     font-weight: bold;
 }
 
-/* കോൾ ബട്ടൺ */
+
 .call-btn {
     border: 1px solid #a00a0a;
     color: #a00a0a;

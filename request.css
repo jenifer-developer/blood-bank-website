@@ -35,6 +35,7 @@ body{
     border-radius: 6px;
     padding: 10px;
     transition: 0.3s;
+    margin-bottom: 15px;
 }
 
 /* FOCUS EFFECT */
@@ -49,24 +50,28 @@ body{
     background: linear-gradient(to right, #ff4d4d, #cc0000);
     border:none;
     color:white;
-    padding:12px;
-    width:100%;
+    padding:8px 16px !important;
+    width:500px !important;
+    display: block !important;
+    margin: 30px auto 0 auto !important;
     border-radius:8px;
     font-weight:600;
     transition:0.3s;
-    margin-top: 15px;
+    cursor: pointer;
+    
 }
 .create {
     display: block;
     width: 100%;             /* ചിത്രം ഫോം കാർഡിന്റെ ഉള്ളിൽ മാത്രം ഒതുങ്ങി നിൽക്കാൻ */
     height: auto;            /* ചിത്രത്തിന്റെ ഒറിജിനൽ അനുപാതം നിലനിർത്താൻ */
-    margin-top: -85px;
+    margin-top: -150px !important;
     margin-bottom: 0;        /* താഴെയുള്ള അധിക മാർജിൻ പൂർണ്ണമായി ഒഴിവാക്കി */
     padding: 0;
 }
 /* BUTTON HOVER */
 .btn-request:hover{
     transform: scale(1.02);
+    opacity: 0.9;
 }
 
 /* MOBILE */
