@@ -40,10 +40,11 @@ if (isset($_POST['submit_contact'])) {
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
     <header>
+        <h4>hejfje</h4>
         <!-- Fully Responsive Bootstrap Navbar -->
         <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
@@ -63,8 +64,8 @@ if (isset($_POST['submit_contact'])) {
                         <li class="nav-item nav-items"><a class="nav-link" href="#contact-section">Contact</a></li>
                         <li class="nav-item nav-btn"><a class="nav-link" href="login-b.php">Login</a></li>
                         <li class="nav-item nav-btn"><a class="nav-link" href="sign-b.php">Sign Up</a></li>
-                        <li class="nav-item nav-btn">
-                            <a href="request.php" class="Request-btn nav-link">Create Request</a>
+                        <li class="nav-btn">
+                            <a href="request.php" class="request-btn">Create Request</a>
                         </li>
                     </ul>
                 </div>
@@ -141,7 +142,7 @@ if (isset($_POST['submit_contact'])) {
             <div class="row text-center mt-5 mb-4">
                 <div class="col-12">
                     <h2 class="section-heading mb-4">Blood Stock Availability</h2>
-                    <p class="sub-text mb-4">Real-time availability of blood units in our central bank repository.</p>
+                    <p class="sub-text mb-4">sample blood stock levels</p>
                 </div>
             </div>
             
@@ -198,7 +199,7 @@ if (isset($_POST['submit_contact'])) {
                 <div class="col-lg-3 col-6 mb-4">
                     <div class="stock-card available">
                         <div class="blood-drop">AB+</div>
-                        <div class="stock-status">Available</div>
+                        <div class="stock-status">Normal Stock</div>
                         <div class="stock-count">24 Units Available</div>
                     </div>
                 </div>
@@ -206,7 +207,7 @@ if (isset($_POST['submit_contact'])) {
                 <div class="col-lg-3 col-6 mb-4">
                     <div class="stock-card normal">
                         <div class="blood-drop">AB-</div>
-                        <div class="stock-status">Normal Stock</div>
+                        <div class="stock-status">Critical Status</div>
                         <div class="stock-count">11 Units Available</div>
                     </div>
                 </div>
@@ -214,82 +215,77 @@ if (isset($_POST['submit_contact'])) {
         </section>
 
         <!-- About Section (Enhanced with Bootstrap Grid) -->
-        <section id="about" class="container py-5">
-            <h2 class="about-title text-center mb-5">About Our Blood Bank</h2>
+        
+                    <section id="about" class="container">
+    <div class="text-center mb-5">
+        <h2 class="about-title">About Our Blood Bank</h2>
+    </div>
 
-            <!-- TOP 3 BOXES -->
-            <div class="row mb-5">
-                <div class="col-md-4 mb-4">
-                    <div class="about-box h-100">
-                        <h3>Our Mission</h3>
-                        <p>
-                            Our mission is to save lives by making blood available to everyone in need.
-                            We work to connect donors and patients quickly and safely, ensuring that
-                            no emergency goes unanswered. Through awareness and technology, we aim to
-                            build a reliable blood donation system.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="about-box h-100">
-                        <h3>Our Vision</h3>
-                        <p>
-                            Our vision is to create a world where no life is lost due to blood shortage.
-                            We believe in building a strong community of voluntary donors who are always
-                            ready to help. By encouraging regular donations, we aim for a healthier and
-                            safer society.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="about-box h-100">
-                        <h3>Our Team</h3>
-                        <p>
-                            Our team consists of dedicated volunteers, medical staff, and developers
-                            who work together to manage the platform efficiently. We are committed to
-                            providing quick support during emergencies and ensuring a smooth experience
-                            for both donors and patients.
-                        </p>
-                    </div>
-                </div>
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="about-box h-100">
+                <div class="about-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <h3>Our Mission</h3>
+                <p>
+                    Our mission is to save lives by making blood available to everyone in need.
+                    We work to connect donors and patients quickly and safely, ensuring that
+                    no emergency goes unanswered. Through awareness and technology, we aim to
+                    build a reliable blood donation system.
+                </p>
             </div>
+        </div>
 
-            <!-- HISTORY SECTION -->
-            <div class="row">
-                <div class="col-12">
-                    <div class="about-history">
-                        <h3>Our History</h3>
-                        <p>
-                            Our Blood Bank initiative started as a small effort to help local hospitals
-                            during emergencies. Over time, it has grown into a trusted platform that
-                            connects donors and patients across different locations. With the support of
-                            volunteers and the community, we have been able to save many lives by ensuringtimely blood availability.
-                        </p>
-                        <p>
-                            Today, we continue to expand our network and improve our system to make blood
-                            donation easier and faster. Our goal is to reach more people and build a strong
-                            culture of helping others through donation.
-                        </p>
-                    </div>
-                </div>
+        <div class="col-md-4">
+            <div class="about-box h-100">
+                <div class="about-icon"><i class="fa-solid fa-eye"></i></div>
+                <h3>Our Vision</h3>
+                <p>
+                    Our vision is to create a world where no life is lost due to blood shortage.
+                    We believe in building a strong community of voluntary donors who are always
+                    ready to help. By encouraging regular donations, we aim for a healthier and
+                    safer society.
+                </p>
             </div>
-        </section>
+        </div>
+
+        <div class="col-md-4">
+            <div class="about-box h-100">
+                <div class="about-icon"><i class="fa-solid fa-users"></i></div>
+                <h3>Our Team</h3>
+                <p>
+                    Our team consists of dedicated volunteers, medical staff, and developers
+                    who work together to manage the platform efficiently. We are committed to
+                    providing quick support during emergencies and ensuring a smooth experience
+                    for both donors and patients.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-history">
+        <h3><i class="fa-solid fa-clock-rotate-left"></i>Our History</h3>
+        <p>
+            Our Blood Bank initiative started as a small effort to help local hospitals
+            during emergencies. Over time, it has grown into a trusted platform that
+            connects donors and patients across different locations. With the support of
+            volunteers and the community, we have been able to save many lives by ensuring timely blood availability.
+        </p>
+        <p>
+            Today, we continue to expand our network and improve our system to make blood
+            donation easier and faster. Our goal is to reach more people and build a strong
+            culture of helping others through donation.
+        </p>
+    </div>
+</section>
 
         <!-- Review Section -->
-        <section class="review-section py-5">
-            <h2 class="review-heading text-center mb-4">What People Say About Us</h2>
-
-            <button class="scroll-btn left-btn">&#10094;</button>
-            <button class="scroll-btn right-btn">&#10095;</button>
-
+        
 
             <!-- REVIEW SECTION (Infinite Loop Scroll with Red Theme) -->
 <section class="review-section py-5">
     <div class="container-fluid text-center">
         <h2 class="mb-4 fw-bold text-danger">What People Say About Us</h2>
-        <p class="text-muted mb-4">Real stories from our blood donors and recipients</p>
+        <p class="text-muted mb-4">sample feedback from donors and recipients</p>
         
         <div class="review-scroll-wrapper">
             <div class="review-track">
@@ -370,6 +366,40 @@ if (isset($_POST['submit_contact'])) {
                     <h6 class="fw-bold text-dark">Fast Connection</h6>
                     <p class="text-secondary small mb-0">Found a donor within 15 minutes! Truly a life-saving application for emergency cases.</p>
                 </div>
+                                <div class="review-card">
+                    <h5 class="fw-bold text-danger mb-1">Michael J</h5>
+                    <p class="text-muted small mb-2">Regular Donor</p>
+                    <div class="stars mb-2">★★★★★</div>
+                    <h6 class="fw-bold text-dark">Very Professional</h6>
+                    <p class="text-secondary small mb-0">Friendly staff, clean environment, and a very easy donation process every single time.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="review-card">
+                    <h5 class="fw-bold text-danger mb-1">Sarah K</h5>
+                    <p class="text-muted small mb-2">Patient Family</p>
+                    <div class="stars mb-2">★★★★★</div>
+                    <h6 class="fw-bold text-dark">Life Saving Service</h6>
+                    <p class="text-secondary small mb-0">We urgently needed blood and this platform helped us connect with donors very quickly.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="review-card">
+                    <h5 class="fw-bold text-danger mb-1">Rahul V</h5>
+                    <p class="text-muted small mb-2">Emergency Recipient</p>
+                    <div class="stars mb-2">★★★★★</div>
+                    <h6 class="fw-bold text-dark">Fast Connection</h6>
+                    <p class="text-secondary small mb-0">Found a donor within 15 minutes! Truly a life-saving application for emergency cases.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="review-card">
+                    <h5 class="fw-bold text-danger mb-1">Anita P</h5>
+                    <p class="text-muted small mb-2">Volunteer Donor</p>
+                    <div class="stars mb-2">★★★★★</div>
+                    <h6 class="fw-bold text-dark">Great Initiative</h6>
+                    <p class="text-secondary small mb-0">Smooth process to list as a donor and very transparent notification system.</p>
+                </div>
 
             </div>
         </div>
@@ -436,7 +466,7 @@ if (isset($_POST['submit_contact'])) {
                     </div>
                 </div>
                 <hr>
-                <p class="text-center mb-0">© 2026 Blood Bank | All Rights Reserved</p>
+                <p class="text-center mb-0">© 2026 Blood Bank | All Rights Reserved | Demo project</p>
             </div>
         </footer>
     </main>
