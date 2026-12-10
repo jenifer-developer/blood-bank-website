@@ -53,7 +53,7 @@ if (isset($_POST['signup_btn'])){
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Custom CSS (Untouched) -->
      
-    <link rel="stylesheet" href="sign-b.css">
+    <link rel="stylesheet" href="sign-b.css?v=5">
 </head>
 <body>
     <div class="container py-4">
@@ -127,7 +127,7 @@ if (isset($_POST['signup_btn'])){
                     <img src="blood donation-amico.png" class="signimg img-fluid" alt="Blood Donation">
                 </div>
 
-                <button type="submit" name="signup_btn" class="auth-btn btn w-100">CREATE ACCOUNT</button>
+                <button type="submit" name="signup_btn" class="auth-btn">CREATE ACCOUNT</button>
             </form><p class="login-prompt text-center mt-3">Already a member? <a href="login-b.html">Login</a></p>
         </div>
     </div>

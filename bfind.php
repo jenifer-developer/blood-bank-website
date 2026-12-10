@@ -1,9 +1,17 @@
 <?php
 session_start();
 include 'db.php';
+ 
+$sql = "SELECT 
+            full_name as name,
+            blood_group as blood,
+            city,
+            area,
+            state,
+            status,
+            phone
+        FROM donors";
 
-// ഡാറ്റാബേസിൽ നിന്ന് എല്ലാ ഡോണർമാരുടെയും വിവരങ്ങൾ എടുക്കുന്നു
-$sql = "SELECT full_name as name, blood_group as blood, city, 'Center' as area, 'Kerala' as state, 'Available' as status, phone FROM donors";
 $result = mysqli_query($conn, $sql);
 
 $dbDonors = [];
@@ -25,7 +33,7 @@ if ($result && mysqli_num_rows($result) > 0) {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="bfind.css">
+    <link rel="stylesheet" href="bfind.css?v=2">
 </head>
 
 <body>
@@ -34,7 +42,7 @@ if ($result && mysqli_num_rows($result) > 0) {
 <nav class="navbar navbar-expand-lg custom-nav">
     <div class="container">
 
-        <a class="navbar-brand fw-bold text-white" href="index.html">Find Donor</a>
+        <a class="navbar-brand fw-bold text-white">Find Donor</a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -44,32 +52,32 @@ if ($result && mysqli_num_rows($result) > 0) {
             <ul class="navbar-nav ms-auto align-items-center">
 
                 <li class="nav-item">
-                    <a class="nav-link active" href="index.html">Home</a>
+                    <a class="nav-link active" href="index.php">Home</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="donate.html">Donate</a>
+                    <a class="nav-link" href="donate.php">Donate</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html#about">About</a>
+                    <a class="nav-link" href="index.php#about">About</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html#contact-section">Contact</a>
+                    <a class="nav-link" href="index.php#contact-section">Contact</a>
                 </li>
 
                 <!-- Navigation Action Buttons -->
                 <li class="nav-item ms-lg-2 my-1 my-lg-0">
-                   <a href="login-b.html" class="login-btn">Login</a>
+                   <a href="login-b.php" class="login-btn">Login</a>
                 </li>
 
                 <li class="nav-item ms-lg-2 my-1 my-lg-0">
-                    <a href="sign-b.html" class="signup-btn">Sign up</a>
+                    <a href="sign-b.php" class="signup-btn">Sign up</a>
                 </li>
 
                 <li class="nav-item ms-lg-2 my-1 my-lg-0">
-                     <a href="request.html" class="request-btn">Create Request</a>
+                     <a href="request.php" class="request-btn">Create Request</a>
                 </li>
 
             </ul>
@@ -89,7 +97,6 @@ if ($result && mysqli_num_rows($result) > 0) {
 <!-- SEARCH SECTION -->
 <section class="search-box py-4">
     <div class="container">
-        <!-- JavaScript വാലിഡേഷൻ വർക്ക് ചെയ്യാൻ onsubmit ചേർത്തു -->
         <form id="searchForm" onsubmit="searchDonors(event)">
             <div class="row g-3">
 
@@ -178,11 +185,15 @@ function searchDonors(event) {
 
     // search filtering
     const filtered = allDonors.filter(donor => {
-        const matchBlood = !selectedBlood || donor.blood.toLowerCase() === selectedBlood;
-        const matchCity = !enteredCity || donor.city.toLowerCase().includes(enteredCity);
-        const matchArea = !enteredArea || donor.area.toLowerCase().includes(enteredArea);
-        const matchState = !selectedState || donor.state.toLowerCase() === selectedState;
-        const matchStatus = !selectedStatus || donor.status.toLowerCase() === selectedStatus;
+const matchBlood = !selectedBlood || String(donor.blood || '').toLowerCase() === selectedBlood;
+
+const matchCity = !enteredCity || String(donor.city || '').toLowerCase().includes(enteredCity);
+
+const matchArea = !enteredArea || String(donor.area || '').toLowerCase().includes(enteredArea);
+
+const matchState = !selectedState || String(donor.state || '').toLowerCase() === selectedState;
+
+const matchStatus = !selectedStatus || String(donor.status || '').toLowerCase() === selectedStatus;
 
         return matchBlood && matchCity && matchArea && matchState && matchStatus;
     });
@@ -210,6 +221,15 @@ function searchDonors(event) {
         resultsContainer.innerHTML = `<h4 class="text-danger fw-bold">No Blood Donors Found for this criteria</h4>`;
     }
 }
+document.querySelectorAll(
+    '#blood_group, #city, #area, #state, #availability'
+).forEach(input => {
+    input.addEventListener('change', function () {
+        searchDonors({
+            preventDefault: function () {}
+        });
+    });
+});
 </script>
 
 </body>

@@ -1,5 +1,4 @@
 <?php
-// ഡാറ്റാബേസ് കണക്ഷൻ
 $conn = new mysqli("localhost", "root", "", "blood_bank");
 
 if ($conn->connect_error) {
@@ -40,11 +39,10 @@ if (isset($_POST['submit_contact'])) {
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
     <header>
-        <h4>hejfje</h4>
         <!-- Fully Responsive Bootstrap Navbar -->
         <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
@@ -64,8 +62,8 @@ if (isset($_POST['submit_contact'])) {
                         <li class="nav-item nav-items"><a class="nav-link" href="#contact-section">Contact</a></li>
                         <li class="nav-item nav-btn"><a class="nav-link" href="login-b.php">Login</a></li>
                         <li class="nav-item nav-btn"><a class="nav-link" href="sign-b.php">Sign Up</a></li>
-                        <li class="nav-btn">
-                            <a href="request.php" class="request-btn">Create Request</a>
+                        <li class="nav-item">
+                            <a href="request.php" class="create-req-btn">Create Request</a>
                         </li>
                     </ul>
                 </div>

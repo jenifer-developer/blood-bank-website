@@ -102,10 +102,9 @@ input:focus, select:focus{
 
    
 }
-.auth-btn{
-    width: 98%;
-    padding: 12px;
-    /* background-color: #3498db; */
+.auth-btn {
+    width: 320px;
+    padding: 10px;
     background-color: #d72020;
     color: white;
     border: none;
@@ -113,13 +112,12 @@ input:focus, select:focus{
     font-size: 13px;
     font-weight: bold;
     cursor: pointer;
-    transition:  0.3s;
-    margin-top: 10px;
-    align-items: center;
-    
-
+    transition: 0.3s;
+    margin: 10px auto 0;
+    display: block;
 }
 .auth-btn:hover{
+    color: white;
     background-color: #a51111;
 }
 .login-prompt{
@@ -136,4 +134,51 @@ input:focus, select:focus{
         flex-direction: column;
         gap: 0;
     }
+}
+
+/* SIGNUP PAGE - MOBILE RESPONSIVE FIX */
+
+@media (max-width: 767px) {
+
+    .form-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 20px 15px !important;
+        margin: 0 auto !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        overflow: hidden;
+    }
+
+    .form-wrapper .auth-btn {
+        display: block !important;
+        width: 200px !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        padding: 10px 8px !important;
+        margin: 20px auto 5px !important;
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+        box-sizing: border-box !important;
+        float: none !important;
+    }
+
+    .form-wrapper .signimg {
+        display: block !important;
+        width: 100% !important;
+        max-width: 300px !important;
+        height: auto !important;
+        margin: 15px auto !important;
+        object-fit: contain !important;
+    }
+
+    .form-wrapper .text-center {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow: hidden;
+    }
+
 }

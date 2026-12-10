@@ -15,7 +15,7 @@ if (isset($_POST['submit_request'])) {
     $city = $_POST['city'];
     $address = $_POST['address'];
     $reason = $_POST['reason'];
-    $required_data= $_POST['required_data'];
+    $required_data= $_POST['required_date'];
 
     $sql = "INSERT INTO blood_requests (patient_name,age,gender, phone,
      alt_phone, blood_group, units, urgency ,hospital_name, city, address, reason, required_data)
@@ -44,7 +44,7 @@ if (isset($_POST['submit_request'])) {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="request.css?v=1">
+    <link rel="stylesheet" href="request.css?v=5">
 </head>
 
 <body>
@@ -127,6 +127,7 @@ if (isset($_POST['submit_request'])) {
                 <div class="col-md-6">
                     <input type="text" name="city" class="form-control" placeholder="City / District" required>
                 </div>
+            </div>
             <textarea name="address" class="form-control mb-3" rows="3" placeholder="Full Address" required></textarea>
 
             <!-- ADDITIONAL INFO -->

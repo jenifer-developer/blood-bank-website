@@ -51,12 +51,10 @@ body{
 
 .main-container{
   
-
-   
   position: relative;
   z-index: 999;
     display: flex;
-    width: 750px;
+    width: 700px;
     max-width: 95%;
     height: 450px;     /* important */
     background: white;
@@ -64,6 +62,16 @@ body{
     overflow: hidden;
   
      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+}
+.main-container::after {
+    content: "";
+    position: absolute;
+    top: 10%;
+    bottom: 10%;
+    left: 50%;
+    width: 1px;
+    background: #e8bcbc;
+    transform: translateX(-50%);
 }
 h2{
     color: #c62a2a;
@@ -133,22 +141,23 @@ input:focus{
     border-color: #c12626;
     box-shadow: 0 0 5px rgba(193,38,38,0.3);
 }
-.login-btn{
-    width: 100%;
+.login-btn {
+    width: 220px;
+    display: block;
+    margin: 10px auto 15px;
     box-sizing: border-box;
-    padding: 12px;
+    padding: 10px;
     border-radius: 25px;
     border: none;
     background: linear-gradient(135deg,#df3838 0%, #a00a0a 100%);
-    /* background: linear-gradient(to right,#b73b05,#bf2811); */
     color: white;
     font-weight: bold;
     cursor: pointer;
-     transition: all 0.3s ease;
+    transition: all 0.3s ease;
 }
 .login-btn:hover{ 
-    background: linear-gradient(135deg,#d13434 0%, #940909 100%);
-     /* background: linear-gradient(to right, #d13131, #971a04); */
+    background: linear-gradient(135deg, #940909 0%, #d13434 100%);
+    color: white;
     transform: scale(1.02);
     transition: 0.3s;
 }
@@ -181,4 +190,9 @@ input:focus{
 .forgot-link a:hover,
 .signup-links a:hover{
     text-decoration: underline;
+}
+@media (max-width: 767px) {
+    .main-container::after {
+        display: none;
+    }
 }

@@ -44,7 +44,7 @@ if (isset($_POST['login_btn'])) {
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="login-b.css">
+    <link rel="stylesheet" href="login-b.css?v=2">
 </head>
 <body>
 
@@ -67,7 +67,7 @@ if (isset($_POST['login_btn'])) {
 
 
     <div class="container d-flex justify-content-center align-items-center min-vh-100 py-4">
-        <div class="main-container row w-100">
+        <div class="main-container row">
             
             <div class="left-side col-md-6 p-4">
                 <h2 class="mb-4">Login</h2>
@@ -96,10 +96,9 @@ if (isset($_POST['login_btn'])) {
                         <label class="form-check-label" for="rememberCheck">Remember Me</label>
                     </div>
 
-                    <button type="submit" name="login_btn" class="login-btn btn w-100 mb-3">Login</button>
-
+<button type="submit" name="login_btn" class="login-btn btn mb-3">Login</button>
                     <div class="signup-links text-center">
-                        Not a member? <a href="sign-b.php[">Sign up now</a>
+                        Not a member? <a href="sign-b.php">Sign up now</a>
                     </div>
                 </form>
             </div>

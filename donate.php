@@ -38,7 +38,7 @@ if (isset($_POST['submit_donation'])) {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS (Untouched) -->
-    <link rel="stylesheet" href="donate.css">
+    <link rel="stylesheet" href="donate.css?v=2">
 </head>
 
 <body>
