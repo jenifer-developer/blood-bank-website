@@ -5,7 +5,6 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
-// ഫൂട്ടറിലെ ഫോം സബ്മിറ്റ് ആയാൽ മാത്രം പ്രവർത്തിക്കാൻ
 if (isset($_POST['submit_contact'])) {
     $full_name = $_POST['full_name'];
     $email     = $_POST['email'];
@@ -374,7 +373,7 @@ if (isset($_POST['submit_contact'])) {
 
                 <!-- Card 2 -->
                 <div class="review-card">
-                    <h5 class="fw-bold text-danger mb-1">Sarah K</h5>
+                    <h5 class="fw-bold text-danger mb-1">jenifer</h5>
                     <p class="text-muted small mb-2">Patient Family</p>
                     <div class="stars mb-2">★★★★★</div>
                     <h6 class="fw-bold text-dark">Life Saving Service</h6>
@@ -383,7 +382,7 @@ if (isset($_POST['submit_contact'])) {
 
                 <!-- Card 3 -->
                 <div class="review-card">
-                    <h5 class="fw-bold text-danger mb-1">Rahul V</h5>
+                    <h5 class="fw-bold text-danger mb-1">aswin leo</h5>
                     <p class="text-muted small mb-2">Emergency Recipient</p>
                     <div class="stars mb-2">★★★★★</div>
                     <h6 class="fw-bold text-dark">Fast Connection</h6>
@@ -446,8 +445,8 @@ if (isset($_POST['submit_contact'])) {
                     <div class="col-md-4 mb-3">
                         <h5>Blood Bank</h5>
                         <p>Donate Blood, Save Lives ❤️</p>
-                        <p>📞 +91 98765 43210</p>
-                        <p>📧 support@bloodbank.com</p>
+                        <p>📞 +91 7560860230</p>
+                        <p>📧 jeniferjenifer302@gmail.com</p>
                     </div>
 
                     <div class="col-md-4 mb-3">
